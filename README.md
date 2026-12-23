@@ -17,13 +17,6 @@ I am a Master of Computer Science student at the University of Illinois Urbana-C
 - **Data and messaging:** MySQL, PostgreSQL, Redis, MongoDB, Kafka, RabbitMQ
 - **Cloud and DevOps:** AWS, GCP, Docker, Kubernetes, GitHub Actions
 
-## Publications
-
-Co-first author:
-
-- [Differential Effects of Virtual and Augmented Reality on Social Presence and Engagement in Collaborative Gaming for Unfamiliar Users](https://doi.org/10.1109/VR67842.2026.00063), IEEE VR 2026
-- [Understanding Asymmetric Collaboration in Augmented and Virtual Reality Immersive Environments](https://doi.org/10.1145/3746058.3758399), ACM UIST 2025 (Adjunct)
-
 ## Education and awards
 
 - Master of Computer Science, University of Illinois Urbana-Champaign, expected May 2028
