@@ -1,91 +1,31 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Tracer Cheng. I make distributed systems agree, and golf balls stop going through walls.">
-</p>
+# Guoyueyang (Tracer) Cheng
 
-<p align="center">
-  <a href="https://tracira.github.io"><b>🌐 Website</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/guoyueyangcheng/"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://tracira.github.io/publications/"><b>📄 Papers</b></a>
-</p>
+I am a Master of Computer Science student at the University of Illinois Urbana-Champaign (expected May 2028), looking for Summer 2027 software engineering internships in backend and distributed systems. Previously, I interned as a backend developer at Hefei Xinda Rui Technology and as a game developer at Veer VR.
 
-## 🎮 Character sheet
+[Website](https://tracira.github.io) · [LinkedIn](https://www.linkedin.com/in/guoyueyangcheng/)
 
-```yaml
-name:       Guoyueyang (Tracer) Cheng
-class:      Software engineer, backend and distributed systems
-multiclass: VR/MR game developer
-base:       Master of Computer Science @ UIUC, expected May 2028
-origin:     B.Sc. Computer Science, University of Nottingham (top 2%)
-main_quest: Summer 2027 software engineering internship
-```
+## Projects
 
-## ⚔️ Boss fights
+- **[Distributed Key-Value Store](https://github.com/tracira/raft-kv-store)** (C++20, Raft, Protocol Buffers, Docker): leader election, log replication and quorum commit over a custom RPC layer, reaching 2,500 ops/s with 8 ms p99 latency at 16 concurrent clients.
+- **[TalentAgent](https://github.com/tracira/TalentAgent)** (Python, FastAPI, PostgreSQL/pgvector, Redis, Kafka): semantic job matching that returns top-10 matches over 20K job postings at 45 ms p95 latency.
+- **[CritterEscape](https://github.com/tracira/CritterEscape)** (Unity, Meta SDK, Mirror): a two-player AR escape room for STEM learning, studied in our IEEE VR 2026 paper.
 
-*Click a boss to see how it went down.*
+## Skills
 
-<details>
-<summary><b>👻 The golf ball that walked through walls</b></summary>
-<br>
+- **Languages:** Java, Go, Python, C++, C#, JavaScript, SQL
+- **Backend:** Spring Boot, Spring Cloud, FastAPI, gRPC, Protocol Buffers
+- **Data and messaging:** MySQL, PostgreSQL, Redis, MongoDB, Kafka, RabbitMQ
+- **Cloud and DevOps:** AWS, GCP, Docker, Kubernetes, GitHub Actions
 
-High-speed VR golf shots skipped straight past collision detection. Beaten with Rigidbody `MovePosition` and continuous collision detection, at Veer VR.
-</details>
+## Publications
 
-<details>
-<summary><b>🐌 The 154 ms p99</b></summary>
-<br>
+Co-first author:
 
-My Raft store was waiting for heartbeats to replicate. Sending log entries immediately in per-follower batches and handling requests asynchronously took p99 from **154 ms to 8 ms** and throughput up **15x to 2,500 ops/s** at 16 concurrent clients.
-</details>
+- [Differential Effects of Virtual and Augmented Reality on Social Presence and Engagement in Collaborative Gaming for Unfamiliar Users](https://doi.org/10.1109/VR67842.2026.00063), IEEE VR 2026
+- [Understanding Asymmetric Collaboration in Augmented and Virtual Reality Immersive Environments](https://doi.org/10.1145/3746058.3758399), ACM UIST 2025 (Adjunct)
 
-<details>
-<summary><b>💀 The leader that keeps dying (on purpose)</b></summary>
-<br>
+## Education and awards
 
-A Docker harness runs `kill -9` on the leader of a 3-node cluster. Median failover **375 ms** over 20 trials, and no stale reads in 5 runs under load.
-</details>
-
-<details>
-<summary><b>🔁 The same search, over and over</b></summary>
-<br>
-
-Repeat queries were hammering the vector index in TalentAgent. A versioned Redis read-through cache with commit-safe invalidation took throughput from **300 to 1,200 req/s** in k6 load tests.
-</details>
-
-## 🗺️ Quest log
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/tracira/raft-kv-store"><img src="assets/raft.svg" width="100%" alt="Raft cluster diagram"></a>
-      <br><b><a href="https://github.com/tracira/raft-kv-store">Distributed Key-Value Store</a></b><br>
-      Raft in C++20: leader election, log replication and quorum commit over a custom RPC layer.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/tracira/TalentAgent"><img src="assets/talentagent.svg" width="100%" alt="Job postings turned into embeddings"></a>
-      <br><b><a href="https://github.com/tracira/TalentAgent">TalentAgent</a></b><br>
-      Semantic job matching: pgvector retrieval with skill-overlap re-ranking, FastAPI, Redis and Kafka.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/tracira/CritterEscape"><img src="assets/critterescape.jpg" width="100%" alt="CritterEscape escape room"></a>
-      <br><b><a href="https://github.com/tracira/CritterEscape">CritterEscape</a></b><br>
-      A two-player AR escape room for STEM learning, behind our IEEE VR 2026 paper.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://play.unity.com/en/games/5d7116f5-5be9-46e6-ab80-e2842f0c97d9/5paw5bu65pah5lu25as5"><img src="assets/black-and-white.jpg" width="100%" alt="Black and White game"></a>
-      <br><b><a href="https://play.unity.com/en/games/5d7116f5-5be9-46e6-ab80-e2842f0c97d9/5paw5bu65pah5lu25as5">▶ Black &amp; White (play it)</a></b><br>
-      A co-op puzzle game built in 14 days: your own color is safe, the other one hurts.
-    </td>
-  </tr>
-</table>
-
-## 🌳 Skill tree
-
-<p align="center"><img src="assets/skill-tree.svg" width="100%" alt="Skill tree: backend, distributed systems, cloud and DevOps, XR and games"></p>
-
-## 🏆 Achievements unlocked
-
-- 📄 Co-first author at **IEEE VR 2026** and **ACM UIST 2025** (Adjunct)
-- 🎓 Outstanding Graduate 2026 (Provincial Level)
-- 🌟 Provost's List 2026, Dean's List 2024
+- Master of Computer Science, University of Illinois Urbana-Champaign, expected May 2028
+- B.Sc. in Computer Science, University of Nottingham, GPA 3.81/4.00, top 2%
+- Outstanding Graduate 2026 (Provincial Level), Provost's List 2026, Dean's List 2024
