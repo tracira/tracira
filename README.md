@@ -10,15 +10,3 @@ I am a Master of Computer Science student at the University of Illinois Urbana-C
 - **[TalentAgent](https://github.com/tracira/TalentAgent)** (Python, FastAPI, PostgreSQL/pgvector, Redis, Kafka): semantic job matching that returns top-10 matches over 20K job postings at 45 ms p95 latency.
 - **[CritterEscape](https://github.com/tracira/CritterEscape)** (Unity, Meta SDK, Mirror): a two-player AR escape room for STEM learning, studied in our IEEE VR 2026 paper.
 
-## Skills
-
-- **Languages:** Java, Go, Python, C++, C#, JavaScript, SQL
-- **Backend:** Spring Boot, Spring Cloud, FastAPI, gRPC, Protocol Buffers
-- **Data and messaging:** MySQL, PostgreSQL, Redis, MongoDB, Kafka, RabbitMQ
-- **Cloud and DevOps:** AWS, GCP, Docker, Kubernetes, GitHub Actions
-
-## Education and awards
-
-- Master of Computer Science, University of Illinois Urbana-Champaign, expected May 2028
-- B.Sc. in Computer Science, University of Nottingham, GPA 3.81/4.00, top 2%
-- Outstanding Graduate 2026 (Provincial Level), Provost's List 2026, Dean's List 2024
