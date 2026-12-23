@@ -82,14 +82,7 @@ Repeat queries were hammering the vector index in TalentAgent. A versioned Redis
 
 ## 🌳 Skill tree
 
-```mermaid
-flowchart TD
-  T((Tracer))
-  T --> B["<b>Backend</b><br/>Java · Spring Boot<br/>Spring Cloud<br/>Python · FastAPI"]
-  T --> D["<b>Distributed systems</b><br/>C++ · Raft<br/>RPC · Protobuf<br/>Kafka · Redis"]
-  T --> C["<b>Cloud and DevOps</b><br/>AWS · Docker<br/>Kubernetes<br/>GitHub Actions"]
-  T --> X["<b>XR and games</b><br/>Unity · C#<br/>OpenXR<br/>Meta SDK"]
-```
+<p align="center"><img src="assets/skill-tree.svg" width="100%" alt="Skill tree: backend, distributed systems, cloud and DevOps, XR and games"></p>
 
 ## 🏆 Achievements unlocked
 
