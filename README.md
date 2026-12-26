@@ -6,7 +6,7 @@
 
 💼 Previously, I interned as a backend developer at Hefei Xinda Rui Technology and as a game developer at Veer VR.
 
-🌐 [Website](https://tracira.github.io) · 🤝 [LinkedIn](https://www.linkedin.com/in/guoyueyangcheng/)
+🌐 [Website](https://tracira.github.io) · 🤝 [LinkedIn](https://www.linkedin.com/in/guoyueyangcheng/)· 📧 [Email](mailto:guoyueyangcheng@gmail.com)
 
 ## 🔥 Projects
 
