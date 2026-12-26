@@ -1,4 +1,4 @@
-# Hey, I'm Guoyueyang (Tracer) Cheng 👋
+# Hey, I'm Tracer 👋
 
 **Stay curious. Build things. Have fun doing it.** ✨
 
