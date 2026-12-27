@@ -2,7 +2,7 @@
 
 **Stay curious. Build things. Have fun doing it.** ✨
 
-🎓 I am a Master of Computer Science student at the University of Illinois Urbana-Champaign (expected May 2028), looking for **Summer 2027 software engineering internships** in backend and distributed systems 🚀
+🎓 I am a Master of Computer Science student at the [University of Illinois Urbana-Champaign](https://illinois.edu/) (expected May 2028), looking for **Summer 2027 software engineering internships** in backend and distributed systems 🚀
 
 💼 Previously, I interned as a backend developer at Hefei Xinda Rui Technology and as a game developer at Veer VR.
 
